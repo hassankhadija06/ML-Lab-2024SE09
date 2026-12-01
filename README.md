@@ -20,18 +20,19 @@ Lab work for the **Machine Learning** course (CS-3105), Semester 5.
 
 ## About This Repository
 
-This repository holds my lab submissions for the Machine Learning course. Each lab lives in its own folder with a Jupyter notebook, associated datasets, and a README that explains what the lab covers and how to run it.
+This repository contains my Machine Learning lab submissions. Each lab is organized in its own folder with a Jupyter notebook, an associated dataset where required, and a README explaining the tasks and results.
 
 ## Labs
 
 | Lab | Topic | Status |
 |:--:|:--|:--:|
 | [Lab 01](Lab01) | Python fundamentals: strings, lists, dictionaries, functions, conditionals | Done |
-| [Lab 02](Lab02) | NumPy for numerical computing: array creation, reshaping, slicing, masking, broadcasting and `axis`, seeded random numbers, and analysis of real census, climate and inflation data | Done |
-| [Lab 03](Lab03) | Pandas for data manipulation and cleaning: indexing, filtering, handling missing/invalid values, text standardization, deduplication, type casting, and exploratory analysis of real-world used-car marketplace data | Done |
+| [Lab 02](Lab02) | NumPy for numerical computing: array creation, reshaping, slicing, masking, broadcasting and `axis`, seeded random numbers, and real-world data analysis | Done |
+| [Lab 03](Lab03) | Pandas for data manipulation and cleaning: indexing, filtering, missing values, text standardization, deduplication, type casting, and exploratory analysis | Done |
 | [Lab 05](Lab05) | Simple linear regression for used-car price prediction using NumPy and scikit-learn, with train/test evaluation, residual analysis, and visualizations | Done |
+| [Lab 06](Lab06) | Multiple linear regression using numeric and one-hot encoded categorical features, the normal equation, feature comparison, residual analysis, and predictions | Done |
 
-> New labs are added to this table as they are completed.
+> New labs will be added to this table as they are completed.
 
 ## Repository Structure
 
@@ -40,7 +41,7 @@ ML-Lab-2024SE09/
 ├── README.md
 ├── Lab01/
 │   ├── README.md
-│   └── Lab01.ipynb.ipynb
+│   └── Lab01.ipynb
 ├── Lab02/
 │   ├── README.md
 │   └── Lab02.ipynb
@@ -49,35 +50,39 @@ ML-Lab-2024SE09/
 │   ├── Lab03.ipynb
 │   ├── pakistan_used_cars.csv
 │   └── pakistan_used_cars_clean.csv
-└── Lab05/
+├── Lab05/
+│   ├── READme.md
+│   ├── Lab05.ipynb
+│   ├── pakistan_used_cars_clean.csv
+│   └── images/
+└── Lab06/
     ├── READme.md
-    ├── Lab05.ipynb
-    ├── pakistan_used_cars_clean.csv
-    └── images/
-        ├── fitted_line.png
-        ├── residual_plot.png
-        └── scatter_age_vs_price.png
+    ├── Lab06.ipynb
+    └── pakistan_used_cars_clean.csv
 ```
-
-Every new lab follows the same pattern: a lab folder with its own `README.md`, notebook (`LabXX.ipynb`), and any required datasets.
 
 ## Setup
 
 1. Clone the repository:
+
    ```bash
    git clone https://github.com/hassankhadija06/ML-Lab-2024SE09.git
    cd ML-Lab-2024SE09
    ```
-2. Install Jupyter and the libraries used so far:
+
+2. Install Jupyter and the libraries used by the labs:
+
    ```bash
    pip install notebook numpy pandas matplotlib scikit-learn
    ```
-3. Open any lab notebook:
+
+3. Open a lab notebook:
+
    ```bash
-   jupyter notebook Lab05/Lab05.ipynb
+   jupyter notebook Lab06/Lab06.ipynb
    ```
 
-Lab 01 needs only Python. Lab 02 needs NumPy and Matplotlib for optional visualization. Lab 03 needs Pandas and NumPy. Lab 05 also needs scikit-learn for `LinearRegression`, train/test splitting, and evaluation metrics.
+Lab 01 needs only Python. Lab 02 needs NumPy and Matplotlib. Lab 03 needs Pandas and NumPy. Lab 05 and Lab 06 use NumPy, Pandas, Matplotlib, and scikit-learn.
 
 ## Tools Used
 
@@ -85,8 +90,8 @@ Lab 01 needs only Python. Lab 02 needs NumPy and Matplotlib for optional visuali
 - Jupyter Notebook
 - NumPy (Lab 02 onwards)
 - Pandas (Lab 03 onwards)
-- Matplotlib (Lab 02, optional plot)
-- scikit-learn (Lab 05)
+- Matplotlib (Lab 02 onwards)
+- scikit-learn (Lab 05 onwards)
 - Git and GitHub
 
 ## Author
