@@ -31,6 +31,7 @@ This repository contains my Machine Learning lab submissions. Each lab is organi
 | [Lab 03](Lab03) | Pandas for data manipulation and cleaning: indexing, filtering, missing values, text standardization, deduplication, type casting, and exploratory analysis | Done |
 | [Lab 05](Lab05) | Simple linear regression for used-car price prediction using NumPy and scikit-learn, with train/test evaluation, residual analysis, and visualizations | Done |
 | [Lab 06](Lab06) | Multiple linear regression using numeric and one-hot encoded categorical features, the normal equation, feature comparison, residual analysis, and predictions | Done |
+| [Lab 07](Lab07) | AutoWorth used-car valuation system: model training and serialization, FastAPI REST deployment, interactive 3D showroom, and cloud hosting on Vercel | Done |
 
 > New labs will be added to this table as they are completed.
 
@@ -55,10 +56,20 @@ ML-Lab-2024SE09/
 │   ├── Lab05.ipynb
 │   ├── pakistan_used_cars_clean.csv
 │   └── images/
-└── Lab06/
-    ├── READme.md
-    ├── Lab06.ipynb
-    └── pakistan_used_cars_clean.csv
+├── Lab06/
+│   ├── READme.md
+│   ├── Lab06.ipynb
+│   └── pakistan_used_cars_clean.csv
+└── Lab07/
+    ├── README.md
+    ├── main.py
+    ├── index.html
+    ├── car_price_model.joblib
+    ├── input_schema.json
+    ├── metadata.json
+    ├── requirements.txt
+    ├── vercel.json
+    └── public/
 ```
 
 ## Setup
@@ -82,7 +93,7 @@ ML-Lab-2024SE09/
    jupyter notebook Lab06/Lab06.ipynb
    ```
 
-Lab 01 needs only Python. Lab 02 needs NumPy and Matplotlib. Lab 03 needs Pandas and NumPy. Lab 05 and Lab 06 use NumPy, Pandas, Matplotlib, and scikit-learn.
+Lab 01 needs only Python. Lab 02 needs NumPy and Matplotlib. Lab 03 needs Pandas and NumPy. Lab 05 and Lab 06 use NumPy, Pandas, Matplotlib, and scikit-learn. Lab 07 adds FastAPI, Pydantic, Uvicorn, and joblib for model serving and deployment.
 
 ## Tools Used
 
@@ -92,6 +103,10 @@ Lab 01 needs only Python. Lab 02 needs NumPy and Matplotlib. Lab 03 needs Pandas
 - Pandas (Lab 03 onwards)
 - Matplotlib (Lab 02 onwards)
 - scikit-learn (Lab 05 onwards)
+- FastAPI and Pydantic (Lab 07)
+- Uvicorn and joblib (Lab 07)
+- HTML, CSS, JavaScript, and Google `model-viewer` (Lab 07)
+- Vercel (Lab 07)
 - Git and GitHub
 
 ## Author
